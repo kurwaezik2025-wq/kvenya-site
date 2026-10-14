@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# База данных
+database.db
+
+# VS Code
+.vscode/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db

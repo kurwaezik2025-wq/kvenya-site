@@ -1,0 +1,150 @@
+@media (max-width: 850px) {
+    body {
+        padding: 1rem;
+    }
+    .manuscript {
+        padding: 1.2rem;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    .two-columns {
+        gap: 1.2rem;
+    }
+    .sidebar {
+        flex: 0 0 220px;
+    }
+    .sidebar h2 {
+        font-size: 1rem;
+    }
+    .sidebar li {
+        font-size: 0.85rem;
+    }
+    .content h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 0.8rem;
+    }
+    .manuscript {
+        padding: 1rem;
+    }
+    h1 {
+        font-size: 1.6rem;
+        letter-spacing: 2px;
+    }
+    .subhead {
+        font-size: 0.75rem;
+        padding: 0.3rem 0.8rem;
+    }
+    .elvish-border {
+        margin: 0.8rem 0;
+    }
+    
+    .two-columns {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .sidebar {
+        flex: auto;
+        width: 100%;
+    }
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 0.8rem;
+    }
+    .sidebar li {
+        margin: 0;
+        padding: 0.3rem 0.8rem;
+        background: #f5edda;
+        border-radius: 20px;
+        border-bottom: none;
+    }
+    .sidebar li::before {
+        display: none;
+    }
+    .sidebar h2 {
+        margin: 0.8rem 0 0.5rem 0;
+    }
+    
+    .content {
+        padding: 1rem;
+    }
+    .content h2 {
+        font-size: 1.3rem;
+    }
+    .description-text {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+    .description-text p {
+        margin-bottom: 0.8rem;
+    }
+    
+    .footer-note {
+        padding: 0.6rem 1rem;
+        font-size: 0.7rem;
+        margin-top: 1.5rem;
+    }
+    .main-footer {
+        font-size: 0.65rem;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0.5rem;
+    }
+    .manuscript {
+        padding: 0.8rem;
+    }
+    h1 {
+        font-size: 1.3rem;
+    }
+    .subhead {
+        font-size: 0.65rem;
+    }
+    .sidebar ul {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+    .sidebar li {
+        padding: 0.2rem 0.6rem;
+        font-size: 0.85rem;
+    }
+    .content h2 {
+        font-size: 1.2rem;
+    }
+    .description-text {
+        font-size: 0.85rem;
+    }
+    .footer-note {
+        font-size: 0.6rem;
+        padding: 0.5rem 0.8rem;
+    }
+    .main-footer {
+        font-size: 0.55rem;
+    }
+}
+
+/* Адаптация поиска под телефоны */
+@media (max-width: 768px) {
+    .search-container {
+        margin-top: 0.5rem !important;
+        margin-bottom: 1rem !important;
+    }
+    .search-container form {
+        width: 100%;
+    }
+    .search-container input {
+        width: 100% !important;
+        flex: 1;
+    }
+}

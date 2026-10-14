@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url('../images/pngtree-abstract-background-texture-stone-fence-surrounded-by-lush-green-bushes-image_13791163.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', 'Garamond', 'Georgia', 'Times New Roman', serif;
+    padding: 2rem 1.5rem;
+    color: #2c2418;
+    min-height: 100vh;
+}
+
+/* Контейнер-свиток */
+.manuscript {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: url('../images/grunge-background.jpg');
+    background-repeat: repeat;        
+    background-size: auto;            
+    background-position: top left;    
+    border-radius: 28px;
+    box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+    padding: 2rem;
+    border: 1px solid #e2d5b6;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-main {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: 4px;
+    color: #4a2e1e;
+    text-shadow: 2px 2px 0 #dac292;
+    font-weight: 600;
+    font-family: 'Cinema', 'Georgia', serif;
+}
+
+.subhead {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #6b4c2c;
+    border-top: 1px solid #e2cfaa;
+    border-bottom: 1px solid #e2cfaa;
+    display: inline-block;
+    padding: 0.3rem 1rem;
+    margin-top: 0.5rem;
+    background: #fbf3e0;
+    border-radius: 40px;
+}
+
+.elvish-border {
+    height: 4px;
+    background: repeating-linear-gradient(90deg, #b68b5c, #b68b5c 12px, #ecd9b4 12px, #ecd9b4 24px);
+    margin: 1rem 0;
+    border-radius: 2px;
+}
+
+.two-columns {
+    display: flex;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.sidebar {
+    flex: 0 0 260px;
+    background: #fffcf0;
+    padding: 1.2rem;
+    border-radius: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.sidebar h2 {
+    font-size: 1.2rem;
+    border-left: 4px solid #b68b5c;
+    padding-left: 0.7rem;
+    margin: 1rem 0 0.8rem 0;
+    font-weight: 600;
+    color: #3f2a19;
+}
+
+.sidebar h2:first-child {
+    margin-top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-bottom: 1.2rem;
+}
+
+.sidebar li {
+    margin: 0.6rem 0;
+    font-size: 0.95rem;
+    border-bottom: 1px dashed #eddbbc;
+    padding-bottom: 0.3rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sidebar li::before {
+    content: "✦";
+    color: #b87c4a;
+    font-size: 0.8rem;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #5a3a22;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.sidebar a:hover {
+    color: #b45116;
+    text-decoration: underline;
+}
+
+.content {
+    flex: 1;
+    background: #faf2e0;
+    padding: 1.5rem;
+    border-radius: 28px;
+    box-shadow: inset 0 0 0 1px #fff3df, 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.content h2 {
+    font-size: 1.8rem;
+    color: #664d33;
+    border-bottom: 2px solid #dac18e;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.description-text {
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #2f261b;
+}
+
+.description-text p {
+    margin-bottom: 1rem;
+}
+
+.highlight {
+    background: linear-gradient(120deg, #f7efda 0%, #f7efda 40%, transparent 60%);
+    padding: 0 0.2rem;
+    font-weight: 500;
+    color: #794e26;
+}
+
+.footer-note {
+    margin-top: 2rem;
+    background: #e9ddc4;
+    padding: 0.8rem 1.5rem;
+    border-radius: 40px;
+    font-size: 0.85rem;
+    color: #4c351e;
+    text-align: center;
+    font-family: monospace;
+}
+
+.main-footer {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #8e734e;
+    border-top: 1px solid #e0cfad;
+    padding-top: 1rem;
+}
+
+.fake-link {
+    cursor: default;
+    opacity: 0.85;
+}
+
+.real-link {
+    cursor: pointer;
+}
+
+.tengwar-mock {
+    font-family: monospace;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: #c79a6e;
+}
+/* ===== СТИЛИ ДЛЯ ТАБЛИЦ ===== */
+
+.declension-block {
+    margin: 2rem 0 1.5rem;
+    background: rgba(255, 245, 225, 0.4);
+    border-radius: 20px;
+    padding: 0.5rem;
+}
+
+.declension-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #8B6946;
+    border-bottom: 2px solid #E8D5A8;
+    padding-bottom: 0.3rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+}
+
+/* Сетка для таблиц — 2 колонки */
+.declension-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.declension-section {
+    flex: 1 1 calc(50% - 1.5rem);
+    min-width: 250px;
+    background: #FEF9E8;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.declension-section h4 {
+    background: #E8D5A8;
+    color: #4A3520;
+    padding: 0.5rem 1rem;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.declension-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.declension-table td {
+    padding: 0.5rem 0.8rem;
+    border-bottom: 1px dashed #E8D5A8;
+    vertical-align: top;
+}
+
+.declension-table tr:last-child td {
+    border-bottom: none;
+}
+
+.case-name {
+    font-weight: 700;
+    color: #8B6946;
+    width: 40%;
+    white-space: nowrap;
+}
+
+.case-word {
+    font-family: 'Courier New', monospace;
+    font-weight: 500;
+    color: #2c2418;
+}
+
+.case-translation {
+    color: #7a5a3a;
+    font-style: italic;
+    font-size: 0.8rem;
+    padding-left: 0.5rem;
+}
+
+/* Адаптация под телефоны — на маленьких экранах таблицы становятся одна под другой */
+@media (max-width: 700px) {
+    .declension-section {
+        flex: 1 1 100%;
+    }
+    .declension-title {
+        font-size: 1.2rem;
+    }
+    .case-name {
+        white-space: normal;
+        width: 35%;
+    }
+}

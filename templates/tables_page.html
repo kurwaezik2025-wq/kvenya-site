@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block title %}{{ article.title }} | Архивы Орю Каминари{% endblock %}
+
+{% block content %}
+<h2>{{ article.title }}</h2>
+<div class="description-text">
+    {{ article.content | safe }}
+</div>
+{% endblock %}
